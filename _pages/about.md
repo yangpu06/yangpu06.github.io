@@ -139,7 +139,7 @@ Intra- and Inter-Sample Contrastive Learning.<br>
 
 
  - 基于知识引导变换器的古诗主题与情感联合分析.<br>
-  魏钰婷, 胡琳梅, **朱洋甫**, 吴斌*. <br>
+  魏钰婷, 胡琳梅, 吴斌*,  *朱洋甫**. <br>
   _中文信息学报, 2023_ （CCF-B,中文期刊） <br>
 
 - Self-adaptive Prompt-tuning for Event Extraction in
