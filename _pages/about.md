@@ -20,16 +20,22 @@ redirect_from:
 
  🚩 **About Me**
  
-Yangfu Zhu/朱洋甫  received  PH.D.  (2020.09- 2024.06)  in Computer Science  at Beijing University of Posts and Telecommunications (BUPT), advised by Prof. <a href='https://teacher.bupt.edu.cn/wubin/zh_CN/index/41367/list/index.htm'>**Bin Wu**</a>.  My research lies in machine learning, data mining, and social computing.  During my Ph.D., I'm researching the computer-psychology interdisciplinary field, specifically personality computing.  <br>
-- **Graph Mining and Learning:** (Graph neural network, Information dissemination in social networks )
+<!-- Yangfu Zhu/朱洋甫  received  PH.D.  (2020.09- 2024.06)  in Computer Science  at Beijing University of Posts and Telecommunications (BUPT), advised by Prof. <a href='https://teacher.bupt.edu.cn/wubin/zh_CN/index/41367/list/index.htm'>**Bin Wu**</a>.    <br> -->
+
+Zhu Yangfu is a Lecturer and  Master's supervisor at Capital Normal University.  I received my PhD in Computer Science from Beijing University of Posts and Telecommunications in June 2024. 
+My research interests include  data mining, cognitive computing, and large language models, specifically organized along the main line from "AI for Human Psychology" to "Psychology for AI Machines", including:
+- (1) Machine cognitive computing: large model psychological safety, personality control, sycophancy mitigation, and value alignment.
+- (2) Human psychological computing: personality detection, depression detection, and user behavior analysis.
+
+<!-- - **Graph Mining and Learning:** (Graph neural network, Information dissemination in social networks )
 - **Human-Centered NLP:** (User-generated document analysis, Social de-biasing )   
-- **Multimodal Learning:** (Personality computing, Cultural computing, Fake news detection )
-- **Psychological Assessment of LLMs** <br>
+- **Multimodal Learning:** (Personality computing, Cultural computing, Fake news detection ) -->
+<!-- - **Psychological Assessment of LLMs** <br> -->
 
 朱洋甫，首都师范大学讲师、博士后，硕士生导师，2024年6月博士毕业于北京邮电大学计算机科学与技术专业。研究领域为数据挖掘、认知计算与大语言模型，具体从AI for Human Psychology 向 Psychology for AI Machines 的主线展开。具体包括：
 （1）机器认知计算：大模型心理安全、人格调控、谄媚缓解、价值观对齐。
-（2）人类心理计算：人格检测、郁抑检测、用户行为分析。 
-近五年在数据挖掘和心理计算领域发表国际论文30余篇，聚焦人格计算第一作者发表CCF A 类人工智能顶会SIGIR 2026、ACM MM 2026、IJCAI 2025-2022、AAAI 2024等论文10余篇。主持国家自然科学基金青年基金（C类）、中国博士后科学基金第19批特别资助、第 77 批博后面上、北京市博士后 A 类资助等国家与省部级基金，参与国家重点研发、国家自然科学基金等多项。担任中文信息学会情感计算专委委员、中文信息学会社交媒体处理专委委员；担任 ICLR、CVPR、IJCAI、 AAAI、MM、 WWW、SIGIR等 CCF A类会议程序委员会委员；长期担任 TKDE、TNNLS、 TCSS等IEEE Trans期刊审稿人。
+（2）人类心理计算：人格检测、抑郁检测、用户行为分析。 
+近五年在数据挖掘和心理计算领域发表国际论文30余篇，聚焦人格计算一作发表CCF A 类人工智能顶会SIGIR、ACM MM、IJCAI、AAAI、EMNLP等论文10余篇。主持国家自然科学基金青年基金（C类）、中国博士后科学基金第19批特别资助、第 77 批博后面上、北京市博士后 A 类资助等国家与省部级基金，参与国家重点研发、国家自然科学基金等多项。担任中文信息学会情感计算专委委员、中文信息学会社交媒体处理专委委员；担任自然语言处理顶会 ACL 领域主席； ICLR、CVPR、IJCAI、 AAAI、MM、 WWW、SIGIR等 CCF A类会议程序委员会委员； 长期担任 TKDE、TNNLS、 TCSS等IEEE Trans期刊审稿人。
 
 <!-- I got my Master's degree (2017.09- 2020.06) at Chongqing University of Posts and Telecommunications (CQUPT), advised by Prof. <a href='https://faculty.cqupt.edu.cn/xiaoyp/zh_CN/index.htm'>**Yunpeng Xiao**  </a> and Prof.   <a href='https://www.idata.ah.cn/#/about/leaderDetail?id=2'>**Zuocheng Wang**</a>.  <br>-->
 
@@ -51,7 +57,7 @@ Yangfu Zhu/朱洋甫  received  PH.D.  (2020.09- 2024.06)  in Computer Science  
   
 - **Yangfu Zhu**, Weizhen Tian,  Yuandong Wang, Feng Hang, Zhenzhou Shao.  Causal Scene Deconfounding for 6-DoF Grasp Detection. _ACM MM, 2026_  （ACCEPT, CCF-A, 多媒体顶会） <br>
 
--  **Yangfu Zhu**, Zitong han, Nianwen Ning, Yuting Wei, Yuandong Wang, Feng Hang, Zhenzhou Shao.Debiased Multimodal Personality Understanding through Dual Causal Intervention. _ACM SIGIR, 2026_  （ACCEPT, CCF-A, 数据挖掘顶会） <br>
+-  **Yangfu Zhu**, Zitong Han, Nianwen Ning, Yuting Wei, Yuandong Wang, Feng Hang, Zhenzhou Shao.Debiased Multimodal Personality Understanding through Dual Causal Intervention. _ACM SIGIR, 2026_  （ACCEPT, CCF-A, 数据挖掘顶会） <br>
 
 - Yuandong Wang, Cui Yao, Yuxin Zhao, Zhen Yang, **Yangfu Zhu**, Zhenzhou Shao. MathSight: A Benchmark Exploring Have Vision-Language Models Really Seen in University-Level Mathematical Reasoning?.
   _ACL, 2026_  （ACCEPT, CCF-A, 自然语言处理顶会） <br>
