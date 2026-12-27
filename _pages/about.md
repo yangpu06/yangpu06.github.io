@@ -37,6 +37,8 @@ Yangfu Zhu/朱洋甫  received  PH.D.  (2020.09- 2024.06)  in Computer Science  
 
 
 **2026** <br>
+
+-  Jiachen Tan, **Yangfu Zhu**, Bin Wu, When to Stop: Training-Free Video Temporal Grounding via Endpoint Activation Steering,  _ICLR, 2027_  （ACCEPT, CCF-A,  机器学习顶会） <br>
 - **Yangfu Zhu**,  Hang Feng, Pengpeng Zhou, Yuan Xie, Jiachen Tan, Linyue Wei, Yuandong Wang, Zhenzhou Shao.   Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs. _ACM AAAI, 2027_  （ACCEPT, CCF-A,  人工智能顶会） <br>
 
 -    **Yangfu Zhu**, Linyue Wei, Nianwen Ning, Pengpeng Zhou, Chenguang Song, Yuandong Wang, Zhenzhou Shao. Preserving General Capability in Personality-Aligned LLMs via Orthogonal Gradient Projection  _Findings of EMNLP 2026._（CCF-B, 自然语言处理顶会）<br>
