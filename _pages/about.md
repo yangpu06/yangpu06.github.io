@@ -87,7 +87,7 @@ Yangfu Zhu/朱洋甫  received  PH.D.  (2020.09- 2024.06)  in Computer Science  
 
 -  Yuting Wei, **Yangfu Zhu**, Ting Bai, Bin Wu*. A cross-temporal contrastive disentangled model for ancient Chinese understanding.   _Neural Networks, 2024: 106559._ （CCF-B, 中科院一区） <br>
 
--Meiling Li, **Yangfu Zhu**, Shicheng Li, Bin Wu*.  HG-PerCon: Cross-view contrastive learning for personality prediction. 
+- Meiling Li, **Yangfu Zhu**, Shicheng Li, Bin Wu*.  HG-PerCon: Cross-view contrastive learning for personality prediction. 
   Neural Networks, 2024: 169: 542-554.  （CCF-B, 中科院一区） 
  <!--[<a href='https://www.sciencedirect.com/science/article/pii/S0893608023006044'>PDF</a>] [<a href='https://github.com/moshenglee/HG-PerCon'>Code</a>]-->
 
