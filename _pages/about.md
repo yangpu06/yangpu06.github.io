@@ -132,7 +132,7 @@ Intra- and Inter-Sample Contrastive Learning.<br>
  _ACM MM, 2023: 67-76._ （CCF-A, 多媒体顶会） <br>
 
 
- - 基于知识引导变换器的古诗主题与情感联合分析.<br>
+ - 中国古典诗歌的主题和情感多标签联合分类研究.<br>
   魏钰婷, 胡琳梅, 吴斌*,  **朱洋甫**. <br>
   _中文信息学报, 2023_ （CCF-B,中文期刊） <br>
 
