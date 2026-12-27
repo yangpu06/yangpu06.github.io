@@ -46,44 +46,36 @@ Yangfu Zhu/朱洋甫  received  PH.D.  (2020.09- 2024.06)  in Computer Science  
 - Yuandong Wang, Cui Yao, Yuxin Zhao, Zhen Yang, **Yangfu Zhu**, Zhenzhou Shao. MathSight: A Benchmark Exploring Have Vision-Language Models Really Seen in University-Level Mathematical Reasoning?.
   _ACL, 2026_  （ACCEPT, CCF-A, 自然语言处理顶会） <br>
 
-- 
- Na Li, Fanghui Sun, Yan Zou, **Yangfu Zhu**, Xiatian Zhu, Ying Ma. Adaptive Diffusion-based Augmentation for Recommendation.
+- Na Li, Fanghui Sun, Yan Zou, **Yangfu Zhu**, Xiatian Zhu, Ying Ma. Adaptive Diffusion-based Augmentation for Recommendation.
   _AAAI, 2026_  （CCF-A, 人工智能顶会） <br>
 
 
 
 **2025** <br>
-- 
-Yuxuan Zhang,  **Yangfu Zhu**, Haorui Wang, Bin Wu*. Interesting Culture: Social Relation Recognition from Videos via Culture De-confounding.
+- Yuxuan Zhang,  **Yangfu Zhu**, Haorui Wang, Bin Wu*. Interesting Culture: Social Relation Recognition from Videos via Culture De-confounding.
   _Findings of EMNLP, 2025_  （ACCEPT, CCF-B, 自然语言处理顶会） <br>
 
-- 
-  Yuxuan_Zhang, Bo Wang, Yu Du, **Yangfu Zhu**, Haorui Wang， HaoruiWang, Guangyao Su, Tao Zhou, Bin Wu* Cause and Effect: Video Social Relationship Recognition from Causal Perspective.
+-   Yuxuan_Zhang, Bo Wang, Yu Du, **Yangfu Zhu**, Haorui Wang， HaoruiWang, Guangyao Su, Tao Zhou, Bin Wu* Cause and Effect: Video Social Relationship Recognition from Causal Perspective.
   _ACM MM, 2025_  （ACCEPT, CCF-A, 多媒体顶会） <br>
 
-- 
- **Yangfu Zhu**, Meiling Li, Yuting Wei, Di Liu, Yuqing Li, and Bin Wu*.Learning Causally Disentangled Representations for Fair Personality Detection
+-  **Yangfu Zhu**, Meiling Li, Yuting Wei, Di Liu, Yuqing Li, and Bin Wu*.Learning Causally Disentangled Representations for Fair Personality Detection
   _IJCAI, 2025_  （ACCEPT, CCF-A, 人工智能顶会） <br>
 
-- 
- Yuting Wei, Meiling Li,  **Yangfu Zhu**, Yuanxing Xu, Yuqing Li, Bin Wu*.A diachronic language model for long-time span classical Chinese.
+-  Yuting Wei, Meiling Li,  **Yangfu Zhu**, Yuanxing Xu, Yuqing Li, Bin Wu*.A diachronic language model for long-time span classical Chinese.
  _Information Processing & Management, 2025: 103925._ （CCF-B, 中科院一区） <br>
 
-- 
-  Tingting Zhang, **Yangfu Zhu**, Bin Wu, Chunping Zheng, Jiachen Tan, Zihua Xiong. A general debiasing framework with counterfactual reasoning for multimodal public speaking anxiety detection.
+-   Tingting Zhang, **Yangfu Zhu**, Bin Wu, Chunping Zheng, Jiachen Tan, Zihua Xiong. A general debiasing framework with counterfactual reasoning for multimodal public speaking anxiety detection.
  _Neural Networks 2025: 107314_ （CCF-B, 中科院一区） <br>
 
 
 
 **2024**  <br>
 
- - 
- **Yangfu Zhu**, Yue Xia, Meiling Li, Tingting Zhang, and Bin Wu*. Data Augmented Graph Neural Networks for Personality Detection.
+ -  **Yangfu Zhu**, Yue Xia, Meiling Li, Tingting Zhang, and Bin Wu*. Data Augmented Graph Neural Networks for Personality Detection.
   _AAAI, 2024：664-672._  （CCF-A, 人工智能顶会） <br>
 
 
-- 
-  Meiling Li, Yuting Wei, **Yangfu Zhu**, Siqi Wei, Bin Wu*. Enhancing Multimodal Depression Detection with Intra- and Inter-Sample Contrastive Learning.
+-   Meiling Li, Yuting Wei, **Yangfu Zhu**, Siqi Wei, Bin Wu*. Enhancing Multimodal Depression Detection with Intra- and Inter-Sample Contrastive Learning.
  _Information Sciences, 2024._ （CCF-B, 中科院一区）<br>
 
 - **朱洋甫**, 李美玲,谭嘉辰, 吴斌*. 文本人格检测研究综述.  _计算机科学, 2024_ （CCF-B,中文期刊） <br>
@@ -105,8 +97,6 @@ Yuxuan Zhang,  **Yangfu Zhu**, Haorui Wang, Bin Wu*. Interesting Culture: Social
 **2023**  <br>
 -   Yuting Wei, Yuanxing Xu, Xinru Wei, Simin Yang, **Yangfu Zhu**, Yuqing Li, Di Liu, Bin Wu*. AC-EVAL: Evaluating Ancient Chinese Language Understanding in Large Language Models.   _EMNLP 2024 Findings._（CCF-B, 自然语言处理顶会）<br>
  
-
-
 -  **Yangfu Zhu**, Yuting Wei, Meiling Li, Tingting Zhang, Siqi Wei, Bin Wu*.PCENet: Psychological Clues Exploration Network for Multimodal Personality Assessment.
  _CIKM, 2023: 3667-3676._ （CCF-B, 数据挖掘顶会） <br>
 
@@ -124,34 +114,29 @@ Yuxuan Zhang,  **Yangfu Zhu**, Haorui Wang, Bin Wu*. Interesting Culture: Social
 
  **2022**  <br>
 
--
-**Yangfu Zhu**, Linmei Hu, Xinkai Ge, Wanrong Peng, Bin Wu*.  Contrastive Graph Transformer Network for Personality Detection.
+-**Yangfu Zhu**, Linmei Hu, Xinkai Ge, Wanrong Peng, Bin Wu*.  Contrastive Graph Transformer Network for Personality Detection.
 _IJCAI, 2022: 4559-4565._  （CCF-A, 人工智能顶会） <br>
 
 -
   **Yangfu Zhu**,  Linmei Hu, Nianwen Ning, Wei Zhang, Bin Wu*.   A lexical psycholinguistic knowledge-guided graph neural network for interpretable personality detection. 
   _Knowledge Based Systems, 2022: 249: 108952._ （SCI, 中科院一区） <br>
   
--
-  **Yangfu Zhu**,  Zhanming Guan, Siqi Wei, Bin Wu*.  A Personality Knowledge Graph for Personality Analysis.
+-  **Yangfu Zhu**,  Zhanming Guan, Siqi Wei, Bin Wu*.  A Personality Knowledge Graph for Personality Analysis.
   _IEEE SMC, 2022: 580-585._  （CCF-C, 会议） <br>
   <!--  [<a href='https://github.com/moshenglee/PerKG'>Code</a>] -->
 
 
 
-- 
-  Xuemei Mou, Wei Xu, **Yangfu Zhu**, Yunpeng Xiao*. Social Topic Diffusion Model Based on Rumor and Anti-Rumor and Motivation-Rumor.
+-  Xuemei Mou, Wei Xu, **Yangfu Zhu**, Yunpeng Xiao*. Social Topic Diffusion Model Based on Rumor and Anti-Rumor and Motivation-Rumor.
   _IEEE Transactions on Computational Social Systems, 2022_  （ 社会计算顶刊）<br>
 
   
--
-  Chengguang Song, Yiyang Teng,**Yangfu Zhu**, Siqi Wei, Bin Wu*.  Dynamic graph neural network for fake news detection.  
+-  Chengguang Song, Yiyang Teng,**Yangfu Zhu**, Siqi Wei, Bin Wu*.  Dynamic graph neural network for fake news detection.  
   _Neurocomputing,  2022, 505: 362-374._（ 中科院二区） <br>
   
 **2020**   <br>
   
-- 
-   Yunpeng Xiao*, Jinghua Li, **Yangfu Zhu**, Qian Li.  User behavior prediction of social hotspots based on multimessage interaction and neural network.
+-    Yunpeng Xiao*, Jinghua Li, **Yangfu Zhu**, Qian Li.  User behavior prediction of social hotspots based on multimessage interaction and neural network.
   _IEEE Transactions on Computational Social Systems, 2020_  （社会计算顶刊）<br>
 
  * * *
