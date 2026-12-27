@@ -114,11 +114,10 @@ Yangfu Zhu/朱洋甫  received  PH.D.  (2020.09- 2024.06)  in Computer Science  
 
  **2022**  <br>
 
--**Yangfu Zhu**, Linmei Hu, Xinkai Ge, Wanrong Peng, Bin Wu*.  Contrastive Graph Transformer Network for Personality Detection.
+- **Yangfu Zhu**, Linmei Hu, Xinkai Ge, Wanrong Peng, Bin Wu*.  Contrastive Graph Transformer Network for Personality Detection.
 _IJCAI, 2022: 4559-4565._  （CCF-A, 人工智能顶会） <br>
 
--
-  **Yangfu Zhu**,  Linmei Hu, Nianwen Ning, Wei Zhang, Bin Wu*.   A lexical psycholinguistic knowledge-guided graph neural network for interpretable personality detection. 
+-  **Yangfu Zhu**,  Linmei Hu, Nianwen Ning, Wei Zhang, Bin Wu*.   A lexical psycholinguistic knowledge-guided graph neural network for interpretable personality detection. 
   _Knowledge Based Systems, 2022: 249: 108952._ （SCI, 中科院一区） <br>
   
 -  **Yangfu Zhu**,  Zhanming Guan, Siqi Wei, Bin Wu*.  A Personality Knowledge Graph for Personality Analysis.
